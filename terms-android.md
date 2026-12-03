@@ -6,7 +6,7 @@ permalink: /terms-android
 
 # FrameSmoother for Android — Terms of Service
 
-Effective date: **November 9, 2026** · [日本語](./terms-android-ja) · iPhone version: [Terms of Service](./terms)
+Effective date: **December 4, 2026** · [日本語](./terms-android-ja) · iPhone version: [Terms of Service](./terms)
 
 These terms set out how you may use the Android edition of FrameSmoother (the "App"), obtained from Google Play, and what Naruberio LLC (合同会社ナルベリオ), a company based in Japan (the "Developer"), offers in return. By installing or opening the App you agree to them. If you do not agree, please do not use the App and see section 5 about refunds.
 
@@ -47,8 +47,8 @@ When using the App, please do not:
 
 | Storefront | Price |
 |---|---|
-| Japan | ¥300 (consumption tax included) |
-| United States | US$1.99 (sales tax may be added at checkout) |
+| Japan | ¥600 (consumption tax included) |
+| United States | US$3.99 (sales tax may be added at checkout) |
 | Elsewhere | The local price shown on Google Play |
 
 5-2. **Payment.** Google charges the payment method in your Google Account. The Developer never receives your card or billing details.
